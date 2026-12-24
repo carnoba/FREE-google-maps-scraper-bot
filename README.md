@@ -1,11 +1,11 @@
-# 🤖 FREE Google Maps Scraper Bot: Unlimited Lead Generation
+# Google Maps Business Data Extractor (Python/Playwright)
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python)](https://www.python.org/)
 [![Selenium](https://img.shields.io/badge/Selenium-Automation-43B02A?logo=selenium)](https://www.selenium.dev/)
-[![Status](https://img.shields.io/badge/Cost-100%25%20Free-brightgreen)](https://github.com/carnoba)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![License](https://img.shields.io/badge/License-Open%20Source-orange)](https://github.com/carnoba)
 
-A professional-grade, high-performance lead generation tool designed for marketers, developers, and local businesses. This Python-based bot automates the extraction of business data from Google Maps with **zero API costs** and **unlimited scraping capabilities**..
+A Python/Playwright script that collects publicly listed business data from Google Maps search results for research and lead-qualification workflows. No Google Maps API key is required.
 
 ## 🚀 Why Use This Scraper?
 
@@ -15,9 +15,9 @@ Paying for expensive B2B lead platforms or Google API keys is over. This scraper
 - Competitor Analysis
 - Market Research
 
-## ✨ Premium Features
+## Features
 
-- **Unlimited Extraction**: No caps on the number of leads you can scrape.
+- **Configurable extraction scope**: Runs until the configured query/pages are exhausted; practical limits depend on machine, network, and target-site behavior.
 - **Deep Data Mining**: Extracts Business Name, Phone Number, Address, Website, Ratings, and Review Count.
 - **Auto-Navigation**: Automatically handles pagination, scrolling, and infinite load elements.
 - **Export Ready**: Saves data directly into clean, structured CSV files for immediate use.
